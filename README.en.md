@@ -31,7 +31,7 @@ Copy the whole block into a chat you already use, such as ChatGPT, Claude, or No
 Choose your chat app below. For editing project files, jump to [Claude Code](#claude-code) or [Codex](#codex).
 
 - **ChatGPT or Notion AI.** Copy the contents of [SKILL.md](SKILL.md) and paste them with your draft into the same conversation.
-- **Claude web or desktop chat.** Download [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.2.0/dambaek-chat.zip). Open **Plugins** in the sidebar and upload the ZIP as a skill without unzipping it. Enable Dambaek, then paste your draft into chat. Claude requires code execution and file creation for custom skills. [Claude's Plugins guide](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
+- **Claude web or desktop chat.** Download [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.3.0/dambaek-chat.zip). Open **Plugins** in the sidebar and upload the ZIP as a skill without unzipping it. Enable Dambaek, then paste your draft into chat. Claude requires code execution and file creation for custom skills. [Claude's Plugins guide](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
 
 Then ask:
 
@@ -42,7 +42,7 @@ Then ask:
 
 If your sidebar still says **Customize**, use **Customize → Skills → + → Create skill → Upload a skill**. [Claude's custom skill guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-ZIP SHA-256: `8f534c2eb09ea5416221c983f0a51dec9d4980fa64213fd4831185c5e51cde96`
+ZIP SHA-256: `05cf363131ff95799fa524d9ba2008021f90cd4490ed78b978535e5b46daf4fe`
 
 </details>
 
@@ -53,7 +53,7 @@ ZIP SHA-256: `8f534c2eb09ea5416221c983f0a51dec9d4980fa64213fd4831185c5e51cde96`
 | ChatGPT | Add the file to a project and ask ChatGPT in the project instructions to use Dambaek when editing Korean. |
 | Notion AI | Save the instructions on a page and mention it in your editing request. If the editor cannot read the page, paste the instructions with the draft. |
 
-**Paragraph editing.** Ask Dambaek to connect and reorganize a selected passage or a full draft. See the [paragraph examples](references/examples.md#단락-편집-예시).
+**Paragraph editing.** A plain editing request trims redundant sentences and brings an existing reason next to the point it explains. Ask for spelling only to keep the original sentences in order. See the [paragraph examples](references/examples.md#단락-편집-예시).
 
 **Writing-style card.** Ask for a card from your own samples, then provide it when you want to reuse it. See the [card guide](references/everyday-writing.md#문체-카드).
 

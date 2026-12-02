@@ -1,6 +1,6 @@
 # Behavior review
 
-`cases.json` contains 50 review inputs. Each record supplies the complete request, text and invariants. They are original fixtures, not user manuscripts.
+`cases.json` contains 59 review inputs. Each record supplies the complete request, text and invariants. The dev.log case quotes one short paragraph from the linked pre-edit archive. Other inputs are synthetic. The five `default-` cases use the same plain request; keep source, case IDs and grading criteria outside the editing prompt. For the pickup, rehearsal, refrigerated display and equipment cases, also check ordinary requests: remove a repeated action while preserving time limits and separate responsibilities.
 
 ## Run a review
 

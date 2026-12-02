@@ -10,9 +10,11 @@ SKILL = (ROOT / "SKILL.md").read_text()
 cases = {case["id"]: case for case in json.loads((ROOT / "tests/cases.json").read_text())}
 
 modes = re.findall(r"^- \*\*([^*]+):\*\*", SKILL, re.M)
-for mode in ("다듬기(기본)", "군더더기 정리", "단락 편집(요청할 때만)", "진단만"):
+for mode in ("다듬기(기본)", "군더더기 정리", "단락 편집", "진단만"):
     assert mode in modes, mode
-assert "“이 문단을 다듬어 줘”는 기본 다듬기다" in SKILL
+default = next(line for line in SKILL.splitlines() if line.startswith("- **다듬기(기본):**"))
+assert all(text in default for text in ("담백으로 다듬어 줘", "이 문단을 다듬어 줘", "덜거나 합친다", "대상·순서·이유"))
+assert "“맞춤법만”이면 표기만 고치고" in SKILL
 assert "미리보기 이후 명시적 승인을 받은 경우에만" in SKILL
 assert "현재 요청에 카드를 붙여 넣거나 명시적으로 지정한 경우에만" in SKILL
 

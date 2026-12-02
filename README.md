@@ -33,7 +33,7 @@
 ChatGPT와 Notion AI에서는 지침을 복사하고, Claude 일반 채팅에서는 ZIP을 업로드하세요. 파일을 다루는 [Claude Code](#claude-code)와 [Codex](#codex)는 아래에 별도로 안내합니다.
 
 - **ChatGPT 또는 Notion AI.** [SKILL.md](SKILL.md)의 내용을 복사해 다듬을 글과 함께 같은 대화에 붙여 넣으세요.
-- **Claude 웹 또는 데스크톱 일반 채팅.** [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.2.0/dambaek-chat.zip)을 내려받으세요. 사이드바의 **Plugins**를 열고 압축을 풀지 않은 채 스킬로 업로드하세요. 담백을 켠 뒤 채팅에 초안을 붙여 넣으세요. Claude의 코드 실행·파일 생성 기능이 필요합니다. [Claude Plugins 안내](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
+- **Claude 웹 또는 데스크톱 일반 채팅.** [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.3.0/dambaek-chat.zip)을 내려받으세요. 사이드바의 **Plugins**를 열고 압축을 풀지 않은 채 스킬로 업로드하세요. 담백을 켠 뒤 채팅에 초안을 붙여 넣으세요. Claude의 코드 실행·파일 생성 기능이 필요합니다. [Claude Plugins 안내](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
 
 이렇게 요청해 보세요.
 
@@ -44,7 +44,7 @@ ChatGPT와 Notion AI에서는 지침을 복사하고, Claude 일반 채팅에서
 
 사이드바에 **Customize**가 보이면 **Customize → Skills → + → Create skill → Upload a skill**에서 업로드하세요. [Claude 사용자 스킬 안내](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-ZIP SHA-256: `8f534c2eb09ea5416221c983f0a51dec9d4980fa64213fd4831185c5e51cde96`
+ZIP SHA-256: `05cf363131ff95799fa524d9ba2008021f90cd4490ed78b978535e5b46daf4fe`
 
 </details>
 
@@ -55,7 +55,7 @@ ZIP SHA-256: `8f534c2eb09ea5416221c983f0a51dec9d4980fa64213fd4831185c5e51cde96`
 | ChatGPT | 프로젝트 자료에 지침 파일을 올리고, 프로젝트 지침에 “한국어 글을 다듬을 때 담백을 참고해 줘”라고 적으세요. |
 | Notion AI | 지침을 페이지에 저장한 뒤 편집을 요청할 때 그 페이지를 지정하세요. AI가 페이지를 읽을 수 없으면 지침을 직접 붙여 넣으세요. |
 
-**단락 편집.** 글 전체나 지정한 범위의 문장과 문단을 이어 달라고 요청하세요. [단락 편집 예시](references/examples.md#단락-편집-예시)
+**단락 편집.** “담백으로 다듬어 줘”라고 하면 되풀이한 문장을 덜고 원문에 있는 이유를 관련 안내 곁에 둡니다. 표기만 고치려면 “맞춤법만”이라고 요청하세요. [단락 편집 예시](references/examples.md#단락-편집-예시)
 
 **문체 카드.** 내 글로 짧은 문체 카드를 만들고 필요할 때 다시 제공하세요. [문체 카드 안내](references/everyday-writing.md#문체-카드)
 
