@@ -31,7 +31,7 @@ Copy the whole block into a chat you already use, such as ChatGPT, Claude, or No
 Choose your chat app below. For editing project files, jump to [Claude Code](#claude-code) or [Codex](#codex).
 
 - **ChatGPT or Notion AI.** Copy the contents of [SKILL.md](SKILL.md) and paste them with your draft into the same conversation.
-- **Claude web or desktop chat.** Download [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.3.0/dambaek-chat.zip). Open **Plugins** in the sidebar and upload the ZIP as a skill without unzipping it. Enable Dambaek, then paste your draft into chat. Claude requires code execution and file creation for custom skills. [Claude's Plugins guide](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
+- **Claude web or desktop chat.** Download [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.4.0/dambaek-chat.zip). Open **Plugins** in the sidebar and upload the ZIP as a skill without unzipping it. Enable Dambaek, then paste your draft into chat. Claude requires code execution and file creation for custom skills. [Claude's Plugins guide](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
 
 Then ask:
 
@@ -42,7 +42,7 @@ Then ask:
 
 If your sidebar still says **Customize**, use **Customize → Skills → + → Create skill → Upload a skill**. [Claude's custom skill guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-ZIP SHA-256: `05cf363131ff95799fa524d9ba2008021f90cd4490ed78b978535e5b46daf4fe`
+ZIP SHA-256: `f6f19954ac77f6a6c441087969baac43e9d4e3aeffc5dac8df75d6591cad7bfb`
 
 </details>
 

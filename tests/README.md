@@ -1,6 +1,8 @@
 # Behavior review
 
-`cases.json` contains 59 review inputs. Each record supplies the complete request, text and invariants. The dev.log case quotes one short paragraph from the linked pre-edit archive. Other inputs are synthetic. The five `default-` cases use the same plain request; keep source, case IDs and grading criteria outside the editing prompt. For the pickup, rehearsal, refrigerated display and equipment cases, also check ordinary requests: remove a repeated action while preserving time limits and separate responsibilities.
+`cases.json` contains 65 review inputs. Each record supplies the complete request, text and invariants. The dev.log case quotes one short paragraph from the linked pre-edit archive. Other inputs are synthetic. The five `default-` cases use the same plain request; keep source, case IDs and grading criteria outside the editing prompt. For the pickup, rehearsal, refrigerated display and equipment cases, also check ordinary requests: remove a repeated action while preserving time limits and separate responsibilities.
+
+The last six synthetic cases cover an introduction, a recommendation, a procedure, a personal essay, evidence and a comparison. Check what the reader can understand at the point of use, as well as what survives the edit. Keep evaluation on unseen drafts separate from these development cases. Include a good paragraph that needs no edit and a necessary negative or contrast.
 
 ## Run a review
 

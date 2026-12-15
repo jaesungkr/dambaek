@@ -25,6 +25,16 @@ def manifest(path: str) -> dict:
 
 def check_entry_points() -> None:
     assert list(ROOT.rglob("SKILL.md")) == [SKILL], "Keep a single skill source"
+    # Claude Chat limits descriptions to 200 characters, below the general
+    # Agent Skills limit of 1024. Check the shared, single-line metadata.
+    raw = SKILL.read_bytes()
+    header = re.match(rb"---\r?\n(.*?)\r?\n---\r?\n", raw, re.S)
+    assert header, "Missing skill frontmatter"
+    body = raw[header.end():]
+    assert body.strip() and len(body) < 24_000, "Keep the UTF-8 body below 24,000 bytes"
+    frontmatter = header[1].decode("utf-8")
+    description = re.search(r"^description: (.+)$", frontmatter, re.M)
+    assert description and 1 <= len(description[1].strip()) <= 200, "Claude Chat description length"
     for ref in REFERENCES:
         assert (ROOT / ref).is_file(), f"Missing reference: {ref}"
         assert f"]({ref})" in SKILL.read_text(encoding="utf-8"), f"Unlinked reference: {ref}"

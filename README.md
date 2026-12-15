@@ -33,7 +33,7 @@
 ChatGPT와 Notion AI에서는 지침을 복사하고, Claude 일반 채팅에서는 ZIP을 업로드하세요. 파일을 다루는 [Claude Code](#claude-code)와 [Codex](#codex)는 아래에 별도로 안내합니다.
 
 - **ChatGPT 또는 Notion AI.** [SKILL.md](SKILL.md)의 내용을 복사해 다듬을 글과 함께 같은 대화에 붙여 넣으세요.
-- **Claude 웹 또는 데스크톱 일반 채팅.** [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.3.0/dambaek-chat.zip)을 내려받으세요. 사이드바의 **Plugins**를 열고 압축을 풀지 않은 채 스킬로 업로드하세요. 담백을 켠 뒤 채팅에 초안을 붙여 넣으세요. Claude의 코드 실행·파일 생성 기능이 필요합니다. [Claude Plugins 안내](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
+- **Claude 웹 또는 데스크톱 일반 채팅.** [dambaek-chat.zip](https://github.com/jaesungkr/dambaek/releases/download/v0.4.0/dambaek-chat.zip)을 내려받으세요. 사이드바의 **Plugins**를 열고 압축을 풀지 않은 채 스킬로 업로드하세요. 담백을 켠 뒤 채팅에 초안을 붙여 넣으세요. Claude의 코드 실행·파일 생성 기능이 필요합니다. [Claude Plugins 안내](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
 
 이렇게 요청해 보세요.
 
@@ -44,7 +44,7 @@ ChatGPT와 Notion AI에서는 지침을 복사하고, Claude 일반 채팅에서
 
 사이드바에 **Customize**가 보이면 **Customize → Skills → + → Create skill → Upload a skill**에서 업로드하세요. [Claude 사용자 스킬 안내](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-ZIP SHA-256: `05cf363131ff95799fa524d9ba2008021f90cd4490ed78b978535e5b46daf4fe`
+ZIP SHA-256: `f6f19954ac77f6a6c441087969baac43e9d4e3aeffc5dac8df75d6591cad7bfb`
 
 </details>
 
