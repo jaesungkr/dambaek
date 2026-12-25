@@ -48,4 +48,14 @@ assert original != updated and updated.endswith(suffix)
 for case_id in ("paragraph-reason-and-exception", "paragraph-keep-conditions", "paragraph-unknown-subject",
                 "style-card-authorized-samples", "style-card-current-request"):
     assert cases[case_id]["invariants"]
-print("PASS: four routes, bilingual trial, bundled references and protected fixture")
+
+# Keep the paired requests comparable and the standalone and ZIP guidance in sync.
+assert cases["ending-result"]["input"] == cases["ending-scope"]["input"]
+assert cases["ending-result"]["request"] != cases["ending-scope"]["request"]
+for suffix in ("result", "scope", "caption", "decision", "failure", "spelling"):
+    assert cases[f"ending-{suffix}"]["improvement_checks"]
+assert "답을 전한 뒤에는 사족을 붙이지 않기" in SKILL
+assert "참고 자료 직전" in SKILL
+blog = (ROOT / "references/blog-editing.md").read_text(encoding="utf-8")
+assert "원문에 이미 있는 선택이나 남은 문제로 마무리한다" not in blog
+print("PASS: four routes, bilingual trial, bundled references, protected fixture and ending cases")

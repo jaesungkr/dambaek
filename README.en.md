@@ -110,6 +110,7 @@ See the [platform guide](docs/platforms.md) for account requirements, setup deta
 
 ## How Dambaek preserves meaning
 
+- **Endings.** Stop when the reader has the answer. Cut trailing editorial notes and keep material limits with the claims they qualify.
 - **Counts.** Seeing an otter in the morning and again in the afternoon gives you two sightings. It could be the same otter.
 - **Scope.** In “민지가 사진만 보냈다,” Minji sent only photos. In “민지만 사진을 보냈다,” only Minji sent photos.
 - **Evidence.** A notice that omits the event date tells you what was published. The organizers may already have set a date.
